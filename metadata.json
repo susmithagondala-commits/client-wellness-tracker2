@@ -1,0 +1,6 @@
+{
+  "name": "Client Wellness Programme Tracker",
+  "description": "Full-stack client wellness management system with automated renewal alerts, progress milestone tracking, and reports visualization for HYU Wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
